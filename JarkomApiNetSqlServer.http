@@ -1,0 +1,6 @@
+@JarkomApiNetSqlServer_HostAddress = http://localhost:5115
+
+GET {{JarkomApiNetSqlServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
